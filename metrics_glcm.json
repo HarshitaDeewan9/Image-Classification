@@ -1,0 +1,56 @@
+{
+    "timestamp": "2026-01-22T11:17:11.940842",
+    "dataset": "animals",
+    "image_size": 128,
+    "glcm_params": {
+        "distances": [
+            1,
+            2
+        ],
+        "angles": [
+            0.0,
+            0.7853981633974483,
+            1.5707963267948966,
+            2.356194490192345
+        ],
+        "levels": 256,
+        "properties": [
+            "contrast",
+            "dissimilarity",
+            "homogeneity",
+            "energy",
+            "correlation",
+            "ASM"
+        ]
+    },
+    "train_size": 800,
+    "val_size": 200,
+    "accuracy": 0.77,
+    "classification_report": {
+        "Cat": {
+            "precision": 0.7410714285714286,
+            "recall": 0.83,
+            "f1-score": 0.7830188679245284,
+            "support": 100.0
+        },
+        "Dog": {
+            "precision": 0.8068181818181818,
+            "recall": 0.71,
+            "f1-score": 0.7553191489361702,
+            "support": 100.0
+        },
+        "accuracy": 0.77,
+        "macro avg": {
+            "precision": 0.7739448051948052,
+            "recall": 0.77,
+            "f1-score": 0.7691690084303493,
+            "support": 200.0
+        },
+        "weighted avg": {
+            "precision": 0.7739448051948051,
+            "recall": 0.77,
+            "f1-score": 0.7691690084303494,
+            "support": 200.0
+        }
+    }
+}
